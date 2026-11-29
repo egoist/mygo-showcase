@@ -526,3 +526,14 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: SSH-Guard
+  description: >-
+    A zero-trust native SSH client for macOS and Windows built with MyGo and
+    Ghostty's VT engine. Manage concurrent tabs, local shells and saved hosts,
+    with encrypted credentials and in-process connections that never open a
+    local listening port.
+  url: https://github.com/pandasir/ssh-guard
+  author: pandasir
+  mode: native
+  image: images/ssh-guard.jpg

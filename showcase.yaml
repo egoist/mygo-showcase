@@ -526,3 +526,12 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: RcloneGo
+  description: >-
+    A native desktop app for transferring files, managing mounts, and verifying
+    data with rclone. Licensed under Apache-2.0.
+  url: https://github.com/DeliciousBuding/rclonego
+  author: DeliciousBuding
+  mode: native
+  image: images/rclonego.jpg

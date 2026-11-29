@@ -526,3 +526,15 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: DidaDesk
+  description: >-
+    A minimal native desktop task companion for Dida365 / TickTick drawn with
+    MyGo's native UI on top of DidaCLI. Features a global quick-capture
+    launcher, command palette, native date pickers and tag chips, fail-closed
+    single-occurrence recurring task rescheduling with dry-run previews, and
+    strict local privacy isolation.
+  url: https://github.com/DeliciousBuding/didadesk
+  author: DeliciousBuding
+  mode: native
+  image: images/didadesk.jpg

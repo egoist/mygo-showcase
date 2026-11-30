@@ -526,3 +526,13 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Manggo
+  description: >-
+    A cross-platform productivity assistant that combines translation,
+    screenshot capture, OCR, and voice input, featuring a distinctive
+    popclip‑like word‑selection assistant and an extensible plugin system.
+  url: https://manggo.pylogmon.cn
+  author: Pylogmon
+  mode: native
+  image: images/manggo.png

@@ -526,3 +526,14 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: MyGuo
+  description: >-
+    A native desktop client for Hongguo short dramas on macOS and Windows,
+    written in pure Go with MyGo's GPU-drawn native UI. Browse recommendations,
+    search and rankings, play episodes with danmaku and comments, and keep a
+    local library of favorites, history and reservations.
+  url: https://github.com/zcyoung2000/MyGuo
+  author: zcyoung2000
+  mode: native
+  image: images/myguo.jpg

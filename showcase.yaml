@@ -526,3 +526,14 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: WinTreeCompare
+  description: >-
+    An NTFS disk analyzer for Windows that reads the $MFT directly to snapshot a
+    whole volume in seconds. Compare snapshots to see which folders and files
+    grew or shrank, browse any snapshot as a size-sorted tree, and protect
+    Windows system files from accidental deletion.
+  url: https://github.com/leesings/WinTreeCompare
+  author: leesings
+  mode: native
+  image: images/wintreecompare.png

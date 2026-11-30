@@ -526,3 +526,15 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: RepoOtter 獭库
+  description: >-
+    RepoOtter is a fully offline desktop app that scans project folders on your machine and shows what each one is, 
+    where it came from, how much space it takes, which stacks it uses, and whether it has uncommitted or unpushed changes. 
+    It adds custom tags with auto-labeling rules, notes, pinning, bulk actions, plus treemap space analysis and reclaimable-space reports (duplicate projects, large files, caches). 
+    Nothing is uploaded; the only network call is the manual update check. 
+    Available in Chinese, Traditional Chinese, Japanese and English, with light/dark themes.  
+  url: https://repootter.dev
+  author: leoz86
+  mode: web
+  image: images/repo-otter.webp

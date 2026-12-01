@@ -526,3 +526,14 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: "饼干TV Cookie TV"
+  description: >-
+    An open-source native desktop IPTV player for macOS, Windows and Linux.
+    Supports M3U, Xtream and Stalker playlists, EPG guides, catch-up playback,
+    multi-screen split view, DLNA casting, a built-in stream sniffer browser,
+    and on-device AI live subtitles.
+  url: https://github.com/hackerlengyue/binggantv
+  author: hackerlengyue
+  mode: native
+  image: images/binggantv.jpg

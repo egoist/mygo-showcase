@@ -526,3 +526,13 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: goglass
+  description: >-
+    A Solid Glass and Liquid Glass native UI component library for MyGo. 37
+    ready-to-use components with Solid, Liquid and Lens optical refraction faces,
+    light and dark themes, and tactile spring pointer physics.
+  url: https://github.com/KevinTao/goglass
+  author: KevinTao
+  mode: native
+  image: images/goglass.jpg

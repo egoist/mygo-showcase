@@ -526,3 +526,16 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+  
+- name: Larder
+  description: >-
+    An open-source, local-first library for the files, folders, web pages,
+    images, videos and Git repositories you want to find again, built for macOS
+    with MyGo's native UI. A global shortcut opens quick capture, collections
+    and tags organize what you save, and one search box looks through names,
+    paths, URLs and notes; the SQLite library works offline and never moves the
+    originals.
+  url: https://github.com/wyl001/larder
+  author: wyl001
+  mode: native
+  image: images/larder.png

@@ -536,3 +536,13 @@
   author: zc310
   mode: native
   image: images/ofd-pdf-converter.png
+
+- name: BoltDB Viewer
+  description: >-
+    An open-source BoltDB viewer built with MyGo's native UI. Browse nested
+    buckets, search keys, inspect values as text, hex or Base64, and export
+    values or a database snapshot.
+  url: https://github.com/zc310/boltdb_viewer
+  author: zc310
+  mode: native
+  image: images/boltdb-viewer.png

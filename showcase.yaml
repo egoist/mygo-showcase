@@ -526,3 +526,15 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Hivetty
+  description: >-
+    An open-source terminal workspace for running coding agents side by side on
+    macOS. Each task gets its own folder or Git worktree, with tabs and split
+    panes that keep running after you quit; a sidebar shows which agents are
+    working, waiting for you or done, diffs are reviewed in place with comments
+    sent back to the agent, and a phone console lets you check in from anywhere.
+  url: https://hivetty.echovic.com
+  author: echoVic
+  mode: native
+  image: images/hivetty.jpg

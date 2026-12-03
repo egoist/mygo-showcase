@@ -526,3 +526,13 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: OFD / PDF Converter
+  description: >-
+    An open-source desktop tool for converting between OFD and PDF on Windows,
+    Linux and macOS. Convert files or folders in batches, with all processing
+    done locally.
+  url: https://github.com/zc310/ofd-pdf-converter
+  author: zc310
+  mode: native
+  image: images/ofd-pdf-converter.png

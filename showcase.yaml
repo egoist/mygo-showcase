@@ -526,3 +526,13 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Duckcat
+  description: >-
+    A native desktop SQL client for DuckDB on macOS, Windows and Linux.
+    Write SQL with completion, explore attached databases, inspect and export
+    query results, and customize the interface with built-in or custom themes.
+  url: https://github.com/mengdu/duckcat
+  author: mengdu
+  mode: native
+  image: images/duckcat.jpg

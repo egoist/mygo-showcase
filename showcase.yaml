@@ -527,13 +527,13 @@
   mode: native
   image: images/aria-fm.jpg
 
-- name: PostDive
+- name: MailCove
   description: >-
     A native IMAP/SMTP email, calendar, and contacts client with an optional
     local or cloud AI assistant and built-in local MCP server. Supports
     multi-account sync, S/MIME and OpenPGP encryption, filter rules,
-    CalDAV/CardDAV, and cross-platform desktop and Android builds.
-  url: https://diver80.github.io/postdive/
+    command palette, CalDAV/CardDAV, and desktop + Android builds.
+  url: https://diver80.github.io/mailcove/
   author: diver80
   mode: native
-  image: images/postdive.jpg
+  image: images/mailcove.jpg

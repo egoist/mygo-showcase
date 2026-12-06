@@ -526,3 +526,14 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: AnonMotion
+  description: >-
+    A pure-Go, native GPU CLI video engine built on MyGo's render plugin for
+    authoring videos in TypeScript and TSX without Node.js or a headless
+    browser. Runs as a single binary with GPU shaders, built-in effects, and
+    fast hardware-accelerated export.
+  url: https://github.com/AnonTokyoLabs/AnonMotion
+  author: wdvxdr1123
+  mode: native
+  image: images/anonmotion.jpg

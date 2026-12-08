@@ -526,3 +526,16 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: mygo-antdesign
+  description: >-
+    An open-source Ant Design style widget library for MyGo's native UI, aligned
+    with antd v6.7.2. It skins MyGo's native controls, adds the antd widgets MyGo
+    lacks, and drives every color, radius and spacing from one set of design
+    tokens with runtime light/dark, brand color and density switching. Its
+    Gallery app shows 100 live example pages with copyable Go code, and runs in
+    the browser as WebAssembly too.
+  url: https://github.com/lishuangquan1987/mygo-antdesign
+  author: lishuangquan1987
+  mode: native
+  image: images/mygo-antdesign.jpg

@@ -526,3 +526,12 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: voiceweak
+  description: >-
+    Standalone, fast, pure-Go offline TTS engine — CLI, OpenAI-compatible HTTP
+    API, TUI, native Material Design 3 GUI, and Android.
+  url: https://github.com/not-hanjo-mei/voiceweak
+  author: not-hanjo-mei
+  mode: native
+  image: images/voiceweak.png

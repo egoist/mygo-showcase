@@ -526,3 +526,15 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Earloop
+  description: >-
+    Earloop is an English listening-and-speaking app with graded practice drawn
+    from real audio and video. Earloop offers content subscriptions, difficult
+    assessment, sentence-by-sentence listening, read-along speaking practice,
+    dictation, and regular review. Tap any subtitle to jump to that sentence
+    and play it.
+  url: https://github.com/AlexanderTramp/Earloop
+  author: AlexanderTramp
+  mode: native
+  image: images/earloop.png

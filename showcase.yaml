@@ -526,3 +526,14 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Plume
+  description: >-
+    A lightweight native desktop email client for macOS and Windows built with
+    Go and MyGo's native UI. Features multi-account IMAP/SMTP sync with IDLE
+    push, SQLite FTS5 offline search, conversation threads, AI summaries, and
+    mailbox cleanup in a single ~8 MB binary.
+  url: https://github.com/KevinXC5/plume
+  author: KevinXC5
+  mode: native
+  image: images/plume.jpg

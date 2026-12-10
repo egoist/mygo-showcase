@@ -3,29 +3,6 @@
 # Apps built with MyGo, shown at https://mygo.run/showcase. To add yours, open a
 # pull request that adds an entry to the end of this list (see README.md).
 
-- name: ArtCraft AppStore
-  description: >-
-    A Windows desktop app downloader based on mygo: it fetches the app list from 
-    getartcraft.com, automatically selects the portable version according to the 
-    current system, and then uses aria2 to pull the installer from GitHub Release.
-  url: https://github.com/zhuzipu/artcraft-appstore
-  author: zhuzipu
-  mode: web
-  image: images/artcraft-appstore.jpg
-
-- name: LSPrinter
-  description: >-
-    LSPrinter is a one-click LAN shared printer connection tool for Windows, built 
-    with MgGo—a pure Go framework featuring native UI. By auto-scanning shared 
-    devices on the same network segment, it lets users install printers with a 
-    simple scan and click, no registry edits or Group Policy tweaks required. 
-    It supports credential management, test page printing, and host-side sharing 
-    diagnostics, all in a portable executable of just 12 MB.
-  url: https://zhuzipu.top/
-  author: zhuzipu
-  mode: native
-  image: images/lsprinter.jpg
-
 - name: MixMusic
   description: >-
     An open-source music player for macOS, Windows and Linux. One search looks
@@ -549,3 +526,26 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: ArtCraft AppStore
+  description: >-
+    A Windows desktop app downloader based on mygo: it fetches the app list from 
+    getartcraft.com, automatically selects the portable version according to the 
+    current system, and then uses aria2 to pull the installer from GitHub Release.
+  url: https://github.com/zhuzipu/artcraft-appstore
+  author: zhuzipu
+  mode: web
+  image: images/artcraft-appstore.jpg
+
+- name: LSPrinter
+  description: >-
+    LSPrinter is a one-click LAN shared printer connection tool for Windows, built 
+    with MgGo—a pure Go framework featuring native UI. By auto-scanning shared 
+    devices on the same network segment, it lets users install printers with a 
+    simple scan and click, no registry edits or Group Policy tweaks required. 
+    It supports credential management, test page printing, and host-side sharing 
+    diagnostics, all in a portable executable of just 12 MB.
+  url: https://zhuzipu.top/
+  author: zhuzipu
+  mode: native
+  image: images/lsprinter.jpg

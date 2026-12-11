@@ -414,19 +414,23 @@
   mode: native
   image: images/ferry-drive.png
 
-- name: Snapover
+- name: "Snapover · 桌临鸽"
   description: >-
-    An open-source clipboard manager for macOS and Windows. Sync text, images,
-    files and folders between computers over a direct, encrypted connection.
+    An open-source clipboard manager for macOS and Windows. Share text,
+    screenshots, files and folders between computers over a direct TLS 1.3
+    connection on your network, with history search, quick paste and a CLI, and
+    no cloud or account.
   url: https://github.com/2fa0/snapover
   author: "2fa0"
   mode: native
   image: images/snapover.jpg
 
-- name: Xylring
+- name: "Xylring · 木年轮"
   description: >-
-    An open-source native Git client for macOS and Windows. Browse commit graphs,
-    review diffs, search history and stage individual hunks.
+    An open-source native Git client for macOS and Windows, made for coding with
+    AI agents. It records which model or agent made each commit, sizes the commit
+    graph by each diff, keeps several repositories and their worktrees on one
+    board with a CLI, and stages diffs by hunk.
   url: https://github.com/2fa0/xylring
   author: "2fa0"
   mode: native
@@ -465,10 +469,10 @@
 
 - name: "Framely · 取景"
   description: >-
-    An open-source screenshot and image pinning tool for Windows, Linux and macOS,
-    drawn with MyGo's native UI. Annotate captures, record a region, recognize
-    text offline and translate it; Windows and Linux also support scrolling
-    screenshots.
+    An open-source tool for screenshots, annotation, pinning, screen recording
+    and offline OCR on Windows, Linux and macOS. Snap to windows, record regions
+    to MP4 or GIF, pull text and tables out of images and translate them, and
+    take scrolling screenshots on Windows and Linux.
   url: https://github.com/wildalley/framely
   author: wildalley
   mode: native
@@ -526,6 +530,626 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Celestine
+  description: >-
+    A fast, native notes app for Mac, Windows and Linux. Pages format as you
+    type, collections show as a list, table, board or calendar, a journal keeps
+    a page for every day, and sync is end-to-end encrypted.
+  url: https://celestine.halid.dev
+  author: imhalid
+  mode: native
+  image: images/celestine.jpg
+
+- name: MyGo Launcher
+  description: >-
+    A portable Windows launcher for the programs, files and folders you use
+    every day, drawn with MyGo's native UI. Group items into pages, click one to
+    run it and stop it from the same grid, and keep icons, layout and running
+    time in a data folder next to the executable.
+  url: https://github.com/canwdev/mygo-launcher
+  author: canwdev
+  mode: native
+  image: images/mygo-launcher.jpg
+
+- name: mygo-shell
+  description: >-
+    An Xshell-style terminal in Go for Windows, macOS and Linux. Tabs mix local
+    shells with SSH sessions, credentials are asked for the way Xshell asks them
+    (password, a key or keyboard-interactive), and the terminal itself is
+    Ghostty's VT core.
+  url: https://github.com/tyjiosen/mygo-shell
+  author: tyjiosen
+  mode: native
+  image: images/mygo-shell.jpg
+
+- name: MyGo Video
+  description: >-
+    A native video player with a local library, WebDAV and IPTV built in, and
+    plugins for Bilibili, Youku and Tencent Video: 1080P DASH, danmaku, live
+    streams, and series grouped across sources.
+  url: https://github.com/pingfury108/mygo-video
+  author: pingfury108
+  mode: native
+  image: images/mygo-video.jpg
+
+- name: UniPac
+  description: >-
+    A place to inspect and act on global packages installed through different
+    package managers, including Homebrew, NPM, Cargo, Bun, Pip, Pipx and UV tool.
+  url: https://github.com/RUBisco0211/unipac
+  author: RUBisco0211
+  mode: native
+  image: images/unipac.png
+
+- name: Ramus
+  description: >-
+    A fast, open-source Git client for macOS, Windows and Linux that stays light
+    on large repositories: it lays out the Linux kernel's 1.5 million commits in
+    under a second. It reads Git's files itself and runs your own git for
+    every write, with line staging, a merge editor, history rewriting, and
+    GitHub and GitLab pull request reviews.
+  url: https://github.com/PythonShe/ramus
+  author: PythonShe
+  mode: native
+  image: images/ramus.jpg
+
+- name: Termini
+  description: >-
+    A terminal for Windows, macOS and Linux on MyGo's terminal plugin, with
+    themes, font and cursor settings and a choice of shell. On Windows it adds
+    an Explorer menu that opens it in a folder, as administrator too.
+  url: https://github.com/bestruirui/Termini
+  author: bestruirui
+  mode: native
+  image: images/termini.png
+
+- name: FrpTray
+  description: >-
+    A native Windows desktop manager for frp tunnels. Run multiple frpc
+    instances with form-based proxy and visitor configuration, live logs and
+    traffic charts, one-click start/stop, an embedded frp engine, and in-app
+    updates.
+  url: https://gitcode.com/zxy37/frptray
+  author: Bug2Coder
+  mode: native
+  image: images/frptray.jpg
+
+- name: ReSo Backup
+  description: >-
+    A file backup tool with a MyGo native GUI and CLI. Split files into redundant
+    shares using Reed-Solomon erasure coding, optionally encrypt them with
+    AES-256-GCM, and restore them even when some shares are lost.
+  url: https://github.com/Nigh/ReSoBackup
+  author: Nigh
+  mode: native
+  image: images/reso-backup.jpg
+
+- name: md-previewer
+  description: >-
+    A simple Markdown editor and previewer. Edit the source beside a live GitHub
+    Flavored Markdown preview, with an outline sidebar, recent files and file
+    recovery.
+  url: https://github.com/alwaysbetter1314/md-previewer-mygo
+  author: alwaysbetter1314
+  mode: native
+  image: images/md-previewer-screenshot.png
+
+- name: TCS3200 Sensor Kit
+  description: >-
+    A native Linux app for measuring screen light signals with a TCS3200 sensor
+    and RP2040. View RGB and Clear waveforms, map sensor readings to screen RGB
+    values, and test click latency after color changes.
+  url: https://github.com/Nigh/TCS3200-sensor-kit
+  author: Nigh
+  mode: native
+  image: images/tcs3200-sensor-kit.jpg
+
+- name: Skill Stow
+  description: >-
+    An open-source skill manager for AI agents on macOS, drawn with MyGo's native
+    UI. See which agents read each skill, enable or disable skills per agent,
+    check them before adding or updating, and tidy up duplicate copies and broken
+    links.
+  url: https://github.com/DBAAZzz/skill-stow
+  author: DBAAZzz
+  mode: native
+  image: images/skill-stow.jpg
+
+- name: Eternally
+  description: >-
+    A Windows 11 input method that translates as you type. Pick words and
+    preview the translation next to the caret, press Enter to insert it in the
+    current app, or switch to regular typing with a shortcut.
+  url: https://github.com/wiptgdxv/Eternally
+  author: wiptgdxv
+  mode: native
+  image: images/eternally.jpg
+
+- name: Sheaf
+  description: >-
+    A native macOS app for reviewing changes that span multiple Git repositories.
+    Enter a work item ID to see matching branches, their diffs, and each
+    repository's merge progress in one place.
+  url: https://github.com/no-today/sheaf
+  author: no-today
+  mode: native
+  image: images/sheaf.jpg
+
+- name: "归径 · Guijing"
+  description: >-
+    A native macOS focus app built with MyGo. Set one concrete goal, choose the
+    apps and duration for the session, and settle into an offline nature scene
+    with layered sound; reusable templates and focus history stay on the Mac.
+  url: https://github.com/pyinx/zhuanzhuli
+  author: pyinx
+  mode: native
+  image: images/guijing.jpg
+
+- name: MiniCode
+  description: >-
+    A native macOS workbench for Claude Code. Agent and IDE are two layouts of
+    one window that share the same sessions, editor and terminal.
+  url: https://github.com/ixxxxoooo/minicode
+  author: ixxxxoooo
+  mode: native
+  image: images/minicode.jpg
+
+- name: NebulaDesk
+  description: >-
+    A native, GPU-accelerated desktop client for NebulaGraph v3 with a custom
+    nGQL editor, schema-aware autocomplete, and interactive graph visualization.
+  url: https://github.com/jeanlyn/NebulaDesk
+  author: jeanlyn
+  mode: native
+  image: images/nebuladesk.jpg
+
+- name: Pail
+  description: >-
+    An open-source desktop client for Amazon S3, Cloudflare R2, MinIO and other
+    S3-compatible storage on Windows, macOS and Linux. Browse buckets and object
+    versions, queue transfers that resume after a restart, edit object and bucket
+    settings, and run folder sync jobs.
+  url: https://pail.download
+  author: DejavuMoe
+  mode: native
+  image: images/pail.jpg
+
+- name: NetDream
+  description: >-
+    An offline API client, like Postman, that sends requests from a Go backend.
+    Debug HTTP/2, SSE streams, WebSocket and TCP with goja scripts before and
+    after each request, variables, assertions and .band workspace files.
+  url: https://github.com/kisaragychihaya/NetDream
+  author: kisaragychihaya
+  mode: web
+  image: images/netdream.png
+
+- name: "CarryDock · 绿驿管家"
+  description: >-
+    A portable software manager for Windows. Drop in archives or executables to
+    add apps, then search, launch and update them in place, with per-app launch
+    arguments, environment variables and Start Menu shortcuts.
+  url: https://carrydock.devyi.com/
+  author: youzhiran
+  mode: native
+  image: images/carrydock.jpg
+
+- name: Dipper
+  description: >-
+    A native desktop app for browsing seasonal anime, following series,
+    and automatically downloading new episodes from selected fansub groups.
+  url: https://github.com/steampixel007/Dipper
+  author: steampixel007
+  mode: native
+  image: images/dipper.jpg
+
+- name: Maibooru
+  description: >-
+    An open-source native desktop app for managing personal media libraries on
+    Oxibooru and Szurubooru servers across macOS, Windows and Linux. Browse with
+    tag autocomplete and saved searches, organize posts, tags and pools in bulk,
+    view images, videos and PDFs, and drag-and-drop files in with duplicate
+    detection or back out to other apps.
+  url: https://github.com/mudkipme/maibooru
+  author: mudkipme
+  mode: native
+  image: images/maibooru.jpg
+
+- name: Nevermind
+  description: >-
+    A command palette that extends itself: launch apps, find files, search
+    your clipboard, dictate into any app, or describe what you want and AI
+    builds it as an extension, from palette commands to menu bar items. For
+    macOS and Linux.
+  url: https://nvm.fyi
+  author: pablopunk
+  mode: native
+  image: images/nevermind.jpg
+
+- name: MailCove
+  description: >-
+    A native IMAP/SMTP email, calendar, and contacts client with an optional
+    local or cloud AI assistant and built-in local MCP server. Supports
+    multi-account sync, S/MIME and OpenPGP encryption, filter rules,
+    command palette, CalDAV/CardDAV, and desktop + Android builds.
+  url: https://diver80.github.io/mailcove/
+  author: diver80
+  mode: native
+  image: images/mailcove.jpg
+
+- name: Raglex
+  description: >-
+    A local-first design asset manager and infinite moodboard for Windows, macOS
+    and Linux, drawn with MyGo's native UI. Organize references like Eagle with
+    in-place folder indexing, nested tags, version stacks and offline visual
+    search, or pop out a frameless always-on-top reference window like PureRef.
+  url: https://ranglex.sorai.tw
+  author: Batkixni
+  mode: native
+  image: images/raglex.jpg
+
+- name: GCode
+  description: >-
+    A native desktop workspace for AI-assisted coding on Windows and macOS.
+    Work with coding agents, review file changes, and connect to local or remote
+    project workspaces.
+  url: https://github.com/chengliang4810/GCode
+  author: chengliang4810
+  mode: native
+
+- name: OpenPrintCast
+  description: >-
+    Print from iPhone, iPad, Mac and Android to any printer on your Windows PC.
+    Shares the PC's printers over AirPrint and IPP, with job history, printer
+    status and a one-click firewall fix, from a small native app in the system
+    tray.
+  url: https://github.com/ilyasaftr/OpenPrintCast
+  author: ilyasaftr
+  mode: native
+  image: images/openprintcast.jpg
+
+- name: MCode
+  description: >-
+    An open-source AI coding desktop client written in pure Go and drawn with
+    MyGo's native UI. Run many agent threads, kanban boards and subagent
+    swarms in one window, and take over sessions from a bundled web app.
+  url: https://github.com/miniers/MCode
+  author: miniers
+  mode: native
+  image: images/mcode.jpg
+
+- name: Hearth
+  description: >-
+    A free, open-source desktop hub for your local dev environment on macOS,
+    Windows, and Linux. Inspects runtimes, PATH, Docker/Colima, Kubernetes,
+    local databases, and AI agents (skills, MCP, usage) in one native Go binary,
+    applying changes only after showing a plan, diff, and backup.
+  url: https://github.com/Blinks44/hearth
+  author: Blinks44
+  mode: native
+  image: images/hearth.jpg
+
+- name: MochiPic
+  description: >-
+    A native batch image editor for macOS and Windows. Crop, watermark, and
+    convert photos locally, then export the whole batch.
+  url: https://mochipic.zhenhua.lu/
+  author: luzhenhua
+  mode: native
+  image: images/mochipic.webp
+
+- name: gotion
+  description: >-
+    A native Notion client for Linux, macOS and Windows. Open and edit pages
+    offline, see every task due today across your databases, view databases as
+    tables, boards or calendars, and jot things down with a global shortcut.
+  url: https://gotion.ryanda.my.id
+  author: ryandaaa
+  mode: native
+  image: images/gotion.jpg
+
+- name: ArcMD
+  description: >-
+    An open-source native Markdown editor and workspace for macOS, Windows and
+    Linux inspired by the Arc browser. Organizes local .md folders into themed
+    Spaces with global favorites and pinned tabs, alongside native TeX math,
+    Excalidraw-compatible whiteboards, mind maps, multi-view databases and a
+    built-in Space Q&A agent.
+  url: https://arcmd.wl.do
+  author: Ciao1019
+  mode: native
+  image: images/arcmd.jpg
+
+- name: SSHFS Drive
+  description: >-
+    A Windows app that mounts SSH servers as drive letters, written in Go: SSH
+    and SFTP run inside the process and WinFsp turns the session into a drive,
+    so it needs neither sshfs.exe nor Electron. Passwords stay in the Windows
+    credential store, and cached metadata keeps folders on a slow link quick.
+  url: https://github.com/qiaoyongfeng/sshfs-drive
+  author: qiaoyongfeng
+  mode: native
+  image: images/sshfs-drive.jpg
+
+- name: QuotaWatcher
+  description: >-
+    A desktop dashboard for the official subscription quotas of AI coding CLIs
+    (Antigravity CLI, Claude Code and Codex CLI). It never touches tokens: it runs
+    each CLI's own zero-cost usage command, supports multiple accounts and config
+    directories, and adds a translucent always-on-top widget and signed
+    auto-updates.
+  url: https://github.com/gonewx/QuotaWatcher
+  author: gonewx
+  mode: web
+  image: images/quotawatcher.jpg
+
+- name: Koma
+  description: >-
+    A screenshot and annotation tool for Windows. Press Ctrl+Shift+A to freeze
+    every monitor, snap to windows, annotate in place and double-click to copy;
+    it also captures scrolling windows, pins shots on the desktop and reads text
+    with OCR.
+  url: https://github.com/Kutius/koma
+  author: Kutius
+  mode: native
+  image: images/koma.png
+
+- name: MyNodepad
+  description: >-
+    A lightweight plain-text editor for macOS, Windows and Linux. Tabs, automatic
+    UTF-8 and GB18030, find and replace, and syntax highlighting stay in one native
+    window, with Markdown preview, JSON formatting, local history and a terminal
+    underneath.
+  url: https://nodepad.nbetcd.com
+  author: Banfuguang
+  mode: native
+  image: images/mynodepad.jpg
+- name: SyncMaid
+  description: >-
+    A portable one-way file sync utility for Windows. Watch or schedule a source
+    folder to keep multiple destinations in sync, each with its own filters and
+    Mirror, Add-only, or Move strategy, plus a system tray and run history.
+  url: https://github.com/dantewang/SyncMaid.go
+  author: dantewang
+  mode: native
+  image: images/syncmaid.png
+
+- name: zeolite
+  description: >-
+    A macOS app that keeps AI agents in Docker sandboxes. A sandbox holds none
+    of your Mac's files and leaves only by the network interfaces you allow,
+    while a probe sees it at the exit address you expect; where you allow it,
+    its agent runs programs of your Mac behind a Seatbelt wall.
+  url: https://github.com/yewcast97/zeolite
+  author: yewcast97
+  mode: native
+  image: images/zeolite.jpg
+
+- name: "馨Cast (XinCast)"
+  description: >-
+    A third-party Apple Podcasts client for Windows. Browse the full Apple
+    Podcasts catalog, sync playback progress with your Apple account, and keep
+    episodes in a queue, in a glassy ambient-glow interface with a full-screen
+    vinyl stage and system media key support.
+  url: https://github.com/lengfc09/xincast
+  author: lengfc09
+  mode: web
+  image: images/xincast.jpg
+
+- name: SSH-Guard
+  description: >-
+    A zero-trust native SSH client for macOS and Windows built with MyGo and
+    Ghostty's VT engine. Manage concurrent tabs, local shells and saved hosts,
+    with encrypted credentials and in-process connections that never open a
+    local listening port.
+  url: https://github.com/pandasir/ssh-guard
+  author: pandasir
+  mode: native
+  image: images/ssh-guard.jpg
+
+- name: RcloneGo
+  description: >-
+    A native desktop app for transferring files, managing mounts, and verifying
+    data with rclone. Licensed under Apache-2.0.
+  url: https://github.com/DeliciousBuding/rclonego
+  author: DeliciousBuding
+  mode: native
+  image: images/rclonego.jpg
+
+- name: DidaDesk
+  description: >-
+    A small desktop app for your Dida365 / TickTick tasks, built on DidaCLI.
+    Add tasks from anywhere with a quick-capture shortcut, use a command palette,
+    and move one occurrence of a recurring task after previewing the change.
+  url: https://github.com/DeliciousBuding/didadesk
+  author: DeliciousBuding
+  mode: native
+  image: images/didadesk.jpg
+
+- name: MyGuo
+  description: >-
+    A native desktop client for Hongguo short dramas on macOS and Windows,
+    written in pure Go with MyGo's GPU-drawn native UI. Browse recommendations,
+    search and rankings, play episodes with danmaku and comments, and keep a
+    local library of favorites, history and reservations.
+  url: https://github.com/zcyoung2000/MyGuo
+  author: zcyoung2000
+  mode: native
+  image: images/myguo.jpg
+
+- name: "RepoOtter · 獭库"
+  description: >-
+    An offline desktop app that scans the project folders on your machine and
+    shows what each one is, its stack, its size and any uncommitted or unpushed
+    changes. Tag, note and pin projects, and find space to reclaim from
+    duplicates, large files and caches.
+  url: https://repootter.dev
+  author: leoz86
+  mode: web
+  image: images/repo-otter.webp
+
+- name: gode
+  description: >-
+    An open-source native code editor for macOS, Windows, and Linux (preview).
+    Edit code with language-server support, review Git changes, and run
+    integrated terminals in one workspace.
+  url: https://github.com/pizixi/gode
+  author: pizixi
+  mode: native
+  image: images/gode.webp
+
+- name: WinTreeCompare
+  description: >-
+    An NTFS disk analyzer for Windows that reads the $MFT directly to snapshot a
+    whole volume in seconds. Compare snapshots to see which folders and files
+    grew or shrank, browse any snapshot as a size-sorted tree, and protect
+    Windows system files from accidental deletion.
+  url: https://github.com/leesings/WinTreeCompare
+  author: leesings
+  mode: native
+  image: images/wintreecompare.png
+
+- name: "饼干TV Cookie TV"
+  description: >-
+    An open-source native desktop IPTV player for macOS, Windows and Linux.
+    Supports M3U, Xtream and Stalker playlists, EPG guides, catch-up playback,
+    multi-screen split view, DLNA casting, a built-in stream sniffer browser,
+    and on-device AI live subtitles.
+  url: https://github.com/hackerlengyue/binggantv
+  author: hackerlengyue
+  mode: native
+  image: images/binggantv.jpg
+
+
+- name: Larder
+  description: >-
+    An open-source, local-first library for the files, folders, web pages,
+    images, videos and Git repositories you want to find again, built for macOS
+    with MyGo's native UI. A global shortcut opens quick capture, collections
+    and tags organize what you save, and one search box looks through names,
+    paths, URLs and notes; the SQLite library works offline and never moves the
+    originals.
+  url: https://github.com/wyl001/larder
+  author: wyl001
+  mode: native
+  image: images/larder.png
+
+- name: Hivetty
+  description: >-
+    An open-source terminal workspace for running coding agents side by side on
+    macOS. Each task gets its own folder or Git worktree, with tabs and split
+    panes that keep running after you quit; a sidebar shows which agents are
+    working, waiting for you or done, diffs are reviewed in place with comments
+    sent back to the agent, and a phone console lets you check in from anywhere.
+  url: https://hivetty.echovic.com
+  author: echoVic
+  mode: native
+  image: images/hivetty.jpg
+
+- name: OFD / PDF Converter
+  description: >-
+    An open-source desktop tool for converting between OFD and PDF on Windows,
+    Linux and macOS. Convert files or folders in batches, with all processing
+    done locally.
+  url: https://github.com/zc310/ofd-pdf-converter
+  author: zc310
+  mode: native
+  image: images/ofd-pdf-converter.png
+
+- name: BoltDB Viewer
+  description: >-
+    An open-source BoltDB viewer built with MyGo's native UI. Browse nested
+    buckets, search keys, inspect values as text, hex or Base64, and export
+    values or a database snapshot.
+  url: https://github.com/zc310/boltdb_viewer
+  author: zc310
+  mode: native
+  image: images/boltdb-viewer.png
+
+- name: Duckcat
+  description: >-
+    A native desktop SQL client for DuckDB on macOS, Windows and Linux.
+    Write SQL with completion, explore attached databases, inspect and export
+    query results, and customize the interface with built-in or custom themes.
+  url: https://github.com/mengdu/duckcat
+  author: mengdu
+  mode: native
+  image: images/duckcat.jpg
+
+- name: AnonMotion
+  description: >-
+    A pure-Go, native GPU CLI video engine built on MyGo's render plugin for
+    authoring videos in TypeScript and TSX without Node.js or a headless
+    browser. Runs as a single binary with GPU shaders, built-in effects, and
+    fast hardware-accelerated export.
+  url: https://github.com/AnonTokyoLabs/AnonMotion
+  author: wdvxdr1123
+  mode: native
+  image: images/anonmotion.jpg
+
+- name: Folio
+  description: >-
+    A local-first MarginNote reader, PDF annotator and mind-map workbench for
+    macOS, Windows and Android, built with MyGo's native UI. Import .marginpkg
+    and .marginnotes archives with Apple PencilKit ink, read side-by-side in
+    split PDF and card/board/outline views, excerpt with pressure-sensitive ink,
+    and study with built-in recite masks.
+  url: https://github.com/dongyu-will/folio
+  author: dongyu-will
+  mode: native
+  image: images/folio.jpg
+
+- name: Grove
+  description: >-
+    A fast, quiet outliner for the desktop. Every page is an outline of blocks,
+    pages link with [[double brackets]], each day has its own note, and supertags
+    add fields to blocks; notes stay plain Markdown files that Logseq can open.
+  url: https://github.com/suhasdarsi/grove
+  author: suhasdarsi
+  mode: native
+  image: images/grove.jpg
+
+- name: voiceweak
+  description: >-
+    An offline text-to-speech engine in pure Go. Use it from a CLI, an
+    OpenAI-compatible HTTP API, a TUI, a native Material Design 3 app or Android.
+  url: https://github.com/not-hanjo-mei/voiceweak
+  author: not-hanjo-mei
+  mode: native
+  image: images/voiceweak.png
+
+- name: Gocast
+  description: >-
+    An open-source launcher for Mac, one shortcut away. Open apps, run system
+    and window actions, do math and currencies, search clipboard history and
+    notes, and drop down a floating terminal whose tabs keep running after you
+    quit.
+  url: https://gocast.yichenlab.com
+  author: xcc3641
+  mode: native
+  image: images/gocast.jpg
+
+- name: "Myaoi · 喵译"
+  description: >-
+    A native desktop AI translation, OCR and modular pipeline panel for macOS,
+    Windows and Linux, drawn with MyGo's native UI. Summon a compact Spotlight
+    panel from anywhere, customize up to 9 functional tabs, chain serial or
+    parallel AI steps, and expose safe flows to local CLI and MCP agents.
+  url: https://github.com/ayuilos/myaoi
+  author: Ayuilos
+  mode: native
+  image: images/myaoi.jpg
+
+- name: Earloop
+  description: >-
+    An app for practicing English listening and speaking with graded material
+    from real audio and video. Subscribe to content, listen sentence by sentence,
+    tap a subtitle to replay it, read along, take dictation and review.
+  url: https://github.com/AlexanderTramp/Earloop
+  author: AlexanderTramp
+  mode: native
+  image: images/earloop.jpg
 
 - name: ArtCraft AppStore
   description: >-

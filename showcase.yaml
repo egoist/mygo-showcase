@@ -658,9 +658,9 @@
 
 - name: Eternally
   description: >-
-    A Windows 11 input method with live translation and a native MyGo UI.
-    Choose words and preview translations next to the caret, then press Enter
-    to insert the result in the current app. Switch to regular typing with a shortcut.
+    A Windows 11 input method that translates as you type. Pick words and
+    preview the translation next to the caret, press Enter to insert it in the
+    current app, or switch to regular typing with a shortcut.
   url: https://github.com/wiptgdxv/Eternally
   author: wiptgdxv
   mode: native

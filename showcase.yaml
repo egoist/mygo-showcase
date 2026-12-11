@@ -725,13 +725,11 @@
   mode: web
   image: images/netdream.png
 
-- name: 绿驿管家
+- name: "CarryDock · 绿驿管家"
   description: >-
-    CarryDock is a portable software manager built for Windows. It has been 
-    rewritten in pure Go with MyGo Native UI — rendered directly on the GPU 
-    (Direct3D 11 on Windows) with zero CGO, zero WebView2 dependency, instant 
-    startup, tiny memory footprint, and full backward compatibility with existing
-    CarryDock configuration and software list files.
+    A portable software manager for Windows. Drop in archives or executables to
+    add apps, then search, launch and update them in place, with per-app launch
+    arguments, environment variables and Start Menu shortcuts.
   url: https://carrydock.devyi.com/
   author: youzhiran
   mode: native

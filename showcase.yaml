@@ -666,6 +666,16 @@
   mode: native
   image: images/eternally.jpg
 
+- name: Sheaf
+  description: >-
+    A native macOS app for reviewing changes that span multiple Git repositories.
+    Enter a work item ID to see matching branches, their diffs, and each
+    repository's merge progress in one place.
+  url: https://github.com/no-today/sheaf
+  author: no-today
+  mode: native
+  image: images/sheaf.jpg
+
 - name: "归径 · Guijing"
   description: >-
     A native macOS focus app built with MyGo. Set one concrete goal, choose the

@@ -592,7 +592,9 @@
 
 - name: Termini
   description: >-
-    Just a terminal.
+    A terminal for Windows, macOS and Linux on MyGo's terminal plugin, with
+    themes, font and cursor settings and a choice of shell. On Windows it adds
+    an Explorer menu that opens it in a folder, as administrator too.
   url: https://github.com/bestruirui/Termini
   author: bestruirui
   mode: native

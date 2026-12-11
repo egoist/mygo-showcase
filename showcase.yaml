@@ -1118,3 +1118,14 @@
   author: not-hanjo-mei
   mode: native
   image: images/voiceweak.png
+
+- name: Gocast
+  description: >-
+    An open-source launcher for Mac, one shortcut away. Open apps, run system
+    and window actions, do math and currencies, search clipboard history and
+    notes, and drop down a floating terminal whose tabs keep running after you
+    quit.
+  url: https://gocast.yichenlab.com
+  author: xcc3641
+  mode: native
+  image: images/gocast.jpg

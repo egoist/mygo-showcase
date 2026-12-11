@@ -526,3 +526,12 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: gg
+  description: >-
+    A native desktop Git client with a repository sidebar, a branch graph, and
+    split or unified diffs. It uses your installed Git, so your existing hooks,
+    SSH keys, and credential helper still work.
+  url: https://github.com/karolsko/gg
+  author: karolsko
+  mode: native

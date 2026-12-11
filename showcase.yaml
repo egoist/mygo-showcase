@@ -1129,3 +1129,14 @@
   author: xcc3641
   mode: native
   image: images/gocast.jpg
+
+- name: "Myaoi · 喵译"
+  description: >-
+    A native desktop AI translation, OCR and modular pipeline panel for macOS,
+    Windows and Linux, drawn with MyGo's native UI. Summon a compact Spotlight
+    panel from anywhere, customize up to 9 functional tabs, chain serial or
+    parallel AI steps, and expose safe flows to local CLI and MCP agents.
+  url: https://github.com/ayuilos/myaoi
+  author: Ayuilos
+  mode: native
+  image: images/myaoi.jpg

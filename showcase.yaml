@@ -1140,3 +1140,13 @@
   author: Ayuilos
   mode: native
   image: images/myaoi.jpg
+
+- name: Earloop
+  description: >-
+    An app for practicing English listening and speaking with graded material
+    from real audio and video. Subscribe to content, listen sentence by sentence,
+    tap a subtitle to replay it, read along, take dictation and review.
+  url: https://github.com/AlexanderTramp/Earloop
+  author: AlexanderTramp
+  mode: native
+  image: images/earloop.jpg

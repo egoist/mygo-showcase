@@ -1087,3 +1087,15 @@
   author: wdvxdr1123
   mode: native
   image: images/anonmotion.jpg
+
+- name: Folio
+  description: >-
+    A local-first MarginNote reader, PDF annotator and mind-map workbench for
+    macOS, Windows and Android, built with MyGo's native UI. Import .marginpkg
+    and .marginnotes archives with Apple PencilKit ink, read side-by-side in
+    split PDF and card/board/outline views, excerpt with pressure-sensitive ink,
+    and study with built-in recite masks.
+  url: https://github.com/dongyu-will/folio
+  author: dongyu-will
+  mode: native
+  image: images/folio.jpg

@@ -1109,3 +1109,12 @@
   author: suhasdarsi
   mode: native
   image: images/grove.jpg
+
+- name: voiceweak
+  description: >-
+    An offline text-to-speech engine in pure Go. Use it from a CLI, an
+    OpenAI-compatible HTTP API, a TUI, a native Material Design 3 app or Android.
+  url: https://github.com/not-hanjo-mei/voiceweak
+  author: not-hanjo-mei
+  mode: native
+  image: images/voiceweak.png

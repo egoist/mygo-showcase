@@ -959,11 +959,9 @@
 
 - name: DidaDesk
   description: >-
-    A minimal native desktop task companion for Dida365 / TickTick drawn with
-    MyGo's native UI on top of DidaCLI. Features a global quick-capture
-    launcher, command palette, native date pickers and tag chips, fail-closed
-    single-occurrence recurring task rescheduling with dry-run previews, and
-    strict local privacy isolation.
+    A small desktop app for your Dida365 / TickTick tasks, built on DidaCLI.
+    Add tasks from anywhere with a quick-capture shortcut, use a command palette,
+    and move one occurrence of a recurring task after previewing the change.
   url: https://github.com/DeliciousBuding/didadesk
   author: DeliciousBuding
   mode: native

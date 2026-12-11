@@ -1021,7 +1021,7 @@
   mode: native
   image: images/binggantv.jpg
 
-  
+
 - name: Larder
   description: >-
     An open-source, local-first library for the files, folders, web pages,

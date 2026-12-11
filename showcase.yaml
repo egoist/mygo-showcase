@@ -717,10 +717,9 @@
 
 - name: NetDream
   description: >-
-    An offline Postman alternative that sends requests from a Go backend and
-    renders its UI in the system webview. Debug HTTP/2, SSE streams, WebSocket
-    and TCP with pre/post goja scripts, variables, assertions and .band
-    workspace files — no Electron, no cloud, no account.
+    An offline API client, like Postman, that sends requests from a Go backend.
+    Debug HTTP/2, SSE streams, WebSocket and TCP with goja scripts before and
+    after each request, variables, assertions and .band workspace files.
   url: https://github.com/kisaragychihaya/NetDream
   author: kisaragychihaya
   mode: web

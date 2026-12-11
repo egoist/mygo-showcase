@@ -978,13 +978,12 @@
   mode: native
   image: images/myguo.jpg
 
-- name: RepoOtter 獭库
+- name: "RepoOtter · 獭库"
   description: >-
-    RepoOtter is a fully offline desktop app that scans project folders on your machine and shows what each one is, 
-    where it came from, how much space it takes, which stacks it uses, and whether it has uncommitted or unpushed changes. 
-    It adds custom tags with auto-labeling rules, notes, pinning, bulk actions, plus treemap space analysis and reclaimable-space reports (duplicate projects, large files, caches). 
-    Nothing is uploaded; the only network call is the manual update check. 
-    Available in Chinese, Traditional Chinese, Japanese and English, with light/dark themes.  
+    An offline desktop app that scans the project folders on your machine and
+    shows what each one is, its stack, its size and any uncommitted or unpushed
+    changes. Tag, note and pin projects, and find space to reclaim from
+    duplicates, large files and caches.
   url: https://repootter.dev
   author: leoz86
   mode: web

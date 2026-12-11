@@ -1112,8 +1112,8 @@
 
 - name: voiceweak
   description: >-
-    Standalone, fast, pure-Go offline TTS engine — CLI, OpenAI-compatible HTTP
-    API, TUI, native Material Design 3 GUI, and Android.
+    An offline text-to-speech engine in pure Go. Use it from a CLI, an
+    OpenAI-compatible HTTP API, a TUI, a native Material Design 3 app or Android.
   url: https://github.com/not-hanjo-mei/voiceweak
   author: not-hanjo-mei
   mode: native

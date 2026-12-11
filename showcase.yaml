@@ -469,12 +469,10 @@
 
 - name: "Framely · 取景"
   description: >-
-    An open-source screenshot, annotation, pinning, recording, and offline OCR
-    utility for Windows, Linux and macOS, built with MyGo's native UI (with
-    optional Liquid Glass) and a native Rust ONNX worker. Snap to windows or UI
-    regions, crop and beautify captures, record regions to MP4/GIF (with audio
-    on Linux), extract text and Excel tables offline, translate locally or via
-    APIs, and take scrolling screenshots on Windows and Linux.
+    An open-source tool for screenshots, annotation, pinning, screen recording
+    and offline OCR on Windows, Linux and macOS. Snap to windows, record regions
+    to MP4 or GIF, pull text and tables out of images and translate them, and
+    take scrolling screenshots on Windows and Linux.
   url: https://github.com/wildalley/framely
   author: wildalley
   mode: native

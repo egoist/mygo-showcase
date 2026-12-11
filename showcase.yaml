@@ -1143,12 +1143,10 @@
 
 - name: Earloop
   description: >-
-    Earloop is an English listening-and-speaking app with graded practice drawn
-    from real audio and video. Earloop offers content subscriptions, difficult
-    assessment, sentence-by-sentence listening, read-along speaking practice,
-    dictation, and regular review. Tap any subtitle to jump to that sentence
-    and play it.
+    An app for practicing English listening and speaking with graded material
+    from real audio and video. Subscribe to content, listen sentence by sentence,
+    tap a subtitle to replay it, read along, take dictation and review.
   url: https://github.com/AlexanderTramp/Earloop
   author: AlexanderTramp
   mode: native
-  image: images/earloop.png
+  image: images/earloop.jpg

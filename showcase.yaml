@@ -1150,3 +1150,23 @@
   author: AlexanderTramp
   mode: native
   image: images/earloop.jpg
+
+- name: ArtCraft AppStore
+  description: >-
+    A Windows app that downloads the apps listed on getartcraft.com. It picks
+    the portable build for your system and fetches it from GitHub Releases with
+    aria2.
+  url: https://github.com/zhuzipu/artcraft-appstore
+  author: zhuzipu
+  mode: web
+  image: images/artcraft-appstore.jpg
+
+- name: LSPrinter
+  description: >-
+    A portable Windows tool for connecting to printers shared on your network.
+    It scans the local network and installs a shared printer in one click, and
+    saves credentials, prints test pages and diagnoses sharing on the host.
+  url: https://www.zhuzipu.top/posts/lsprinter.html
+  author: zhuzipu
+  mode: native
+  image: images/lsprinter.jpg

@@ -414,19 +414,23 @@
   mode: native
   image: images/ferry-drive.png
 
-- name: Snapover
+- name: "Snapover · 桌临鸽"
   description: >-
-    An open-source clipboard manager for macOS and Windows. Sync text, images,
-    files and folders between computers over a direct, encrypted connection.
+    An open-source clipboard manager for macOS and Windows. Share text,
+    screenshots, files and folders between computers over a direct TLS 1.3
+    connection on your network, with history search, quick paste and a CLI, and
+    no cloud or account.
   url: https://github.com/2fa0/snapover
   author: "2fa0"
   mode: native
   image: images/snapover.jpg
 
-- name: Xylring
+- name: "Xylring · 木年轮"
   description: >-
-    An open-source native Git client for macOS and Windows. Browse commit graphs,
-    review diffs, search history and stage individual hunks.
+    An open-source native Git client for macOS and Windows, made for coding with
+    AI agents. It records which model or agent made each commit, sizes the commit
+    graph by each diff, keeps several repositories and their worktrees on one
+    board with a CLI, and stages diffs by hunk.
   url: https://github.com/2fa0/xylring
   author: "2fa0"
   mode: native
@@ -526,6 +530,161 @@
   author: Cmdly
   mode: native
   image: images/aria-fm.jpg
+
+- name: Celestine
+  description: >-
+    A fast, native notes app for Mac, Windows and Linux. Pages format as you
+    type, collections show as a list, table, board or calendar, a journal keeps
+    a page for every day, and sync is end-to-end encrypted.
+  url: https://celestine.halid.dev
+  author: imhalid
+  mode: native
+  image: images/celestine.jpg
+
+- name: MyGo Launcher
+  description: >-
+    A portable Windows launcher for the programs, files and folders you use
+    every day, drawn with MyGo's native UI. Group items into pages, click one to
+    run it and stop it from the same grid, and keep icons, layout and running
+    time in a data folder next to the executable.
+  url: https://github.com/canwdev/mygo-launcher
+  author: canwdev
+  mode: native
+  image: images/mygo-launcher.jpg
+
+- name: mygo-shell
+  description: >-
+    An Xshell-style terminal in Go for Windows, macOS and Linux. Tabs mix local
+    shells with SSH sessions, credentials are asked for the way Xshell asks them
+    (password, a key or keyboard-interactive), and the terminal itself is
+    Ghostty's VT core.
+  url: https://github.com/tyjiosen/mygo-shell
+  author: tyjiosen
+  mode: native
+  image: images/mygo-shell.jpg
+
+- name: MyGo Video
+  description: >-
+    A native video player with a local library, WebDAV and IPTV built in, and
+    plugins for Bilibili, Youku and Tencent Video: 1080P DASH, danmaku, live
+    streams, and series grouped across sources.
+  url: https://github.com/pingfury108/mygo-video
+  author: pingfury108
+  mode: native
+  image: images/mygo-video.jpg
+
+- name: UniPac
+  description: >-
+    A place to inspect and act on global packages installed through different
+    package managers, including Homebrew, NPM, Cargo, Bun, Pip, Pipx and UV tool.
+  url: https://github.com/RUBisco0211/unipac
+  author: RUBisco0211
+  mode: native
+  image: images/unipac.png
+
+- name: Ramus
+  description: >-
+    A fast, open-source Git client for macOS, Windows and Linux that stays light
+    on large repositories: it lays out the Linux kernel's 1.5 million commits in
+    under a second. It reads Git's files itself and runs your own git for
+    every write, with line staging, a merge editor, history rewriting, and
+    GitHub and GitLab pull request reviews.
+  url: https://github.com/PythonShe/ramus
+  author: PythonShe
+  mode: native
+  image: images/ramus.jpg
+
+- name: Termini
+  description: >-
+    A terminal for Windows, macOS and Linux on MyGo's terminal plugin, with
+    themes, font and cursor settings and a choice of shell. On Windows it adds
+    an Explorer menu that opens it in a folder, as administrator too.
+  url: https://github.com/bestruirui/Termini
+  author: bestruirui
+  mode: native
+  image: images/termini.png
+
+- name: FrpTray
+  description: >-
+    A native Windows desktop manager for frp tunnels. Run multiple frpc
+    instances with form-based proxy and visitor configuration, live logs and
+    traffic charts, one-click start/stop, an embedded frp engine, and in-app
+    updates.
+  url: https://gitcode.com/zxy37/frptray
+  author: Bug2Coder
+  mode: native
+  image: images/frptray.jpg
+
+- name: ReSo Backup
+  description: >-
+    A file backup tool with a MyGo native GUI and CLI. Split files into redundant
+    shares using Reed-Solomon erasure coding, optionally encrypt them with
+    AES-256-GCM, and restore them even when some shares are lost.
+  url: https://github.com/Nigh/ReSoBackup
+  author: Nigh
+  mode: native
+  image: images/reso-backup.jpg
+
+- name: md-previewer
+  description: >-
+    A simple Markdown editor and previewer. Edit the source beside a live GitHub
+    Flavored Markdown preview, with an outline sidebar, recent files and file
+    recovery.
+  url: https://github.com/alwaysbetter1314/md-previewer-mygo
+  author: alwaysbetter1314
+  mode: native
+  image: images/md-previewer-screenshot.png
+
+- name: TCS3200 Sensor Kit
+  description: >-
+    A native Linux app for measuring screen light signals with a TCS3200 sensor
+    and RP2040. View RGB and Clear waveforms, map sensor readings to screen RGB
+    values, and test click latency after color changes.
+  url: https://github.com/Nigh/TCS3200-sensor-kit
+  author: Nigh
+  mode: native
+  image: images/tcs3200-sensor-kit.jpg
+
+- name: Skill Stow
+  description: >-
+    An open-source skill manager for AI agents on macOS, drawn with MyGo's native
+    UI. See which agents read each skill, enable or disable skills per agent,
+    check them before adding or updating, and tidy up duplicate copies and broken
+    links.
+  url: https://github.com/DBAAZzz/skill-stow
+  author: DBAAZzz
+  mode: native
+  image: images/skill-stow.jpg
+
+- name: Eternally
+  description: >-
+    A Windows 11 input method that translates as you type. Pick words and
+    preview the translation next to the caret, press Enter to insert it in the
+    current app, or switch to regular typing with a shortcut.
+  url: https://github.com/wiptgdxv/Eternally
+  author: wiptgdxv
+  mode: native
+  image: images/eternally.jpg
+
+- name: Sheaf
+  description: >-
+    A native macOS app for reviewing changes that span multiple Git repositories.
+    Enter a work item ID to see matching branches, their diffs, and each
+    repository's merge progress in one place.
+  url: https://github.com/no-today/sheaf
+  author: no-today
+  mode: native
+  image: images/sheaf.jpg
+
+- name: "归径 · Guijing"
+  description: >-
+    A native macOS focus app built with MyGo. Set one concrete goal, choose the
+    apps and duration for the session, and settle into an offline nature scene
+    with layered sound; reusable templates and focus history stay on the Mac.
+  url: https://github.com/pyinx/zhuanzhuli
+  author: pyinx
+  mode: native
+  image: images/guijing.jpg
 
 - name: MiniCode
   description: >-

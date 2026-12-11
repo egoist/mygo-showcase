@@ -977,3 +977,13 @@
   author: zcyoung2000
   mode: native
   image: images/myguo.jpg
+
+- name: Repi
+  description: >-
+    A local-first listening trainer that reads English text aloud with on-device
+    voices and lets you repeat each sentence. Follow along with word-by-word
+    highlighting, look up words in an offline dictionary, and review saved
+    vocabulary with spaced repetition.
+  url: https://github.com/with5/repi
+  author: with5
+  mode: native

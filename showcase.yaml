@@ -1222,3 +1222,13 @@
   author: Pylogmon
   mode: native
   image: images/manggo.png
+
+- name: Mimiloop
+  description: >-
+    A macOS audio player for musicians who learn songs by ear.
+    Select a passage on the waveform to loop it, slow it down without changing
+    the pitch, or isolate vocals, drums, and bass to hear each part clearly.
+  url: https://mottox2.com/mimiloop
+  author: mottox2
+  mode: web
+  image: images/mimiloop.webp

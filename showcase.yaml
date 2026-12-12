@@ -1192,3 +1192,55 @@
   author: karolsko
   mode: native
   image: images/gg.jpg
+
+- name: "云播切片"
+  description: >-
+    A live-stream recorder for Windows and macOS that watches streamers on
+    Douyin, Bilibili and other platforms and records each broadcast when it
+    starts, locally or in the cloud. It also analyzes danmaku, finds
+    highlights and edits the recordings.
+  url: https://live.zyue.wiki/download
+  author: lizhongyue248
+  mode: native
+  image: images/yunbo.jpg
+
+- name: Foyer
+  description: >-
+    A local service manager for macOS. Save each project folder and start
+    command once, then start, stop, inspect live logs, and keep services running
+    from the menu bar.
+  url: https://foyer.pinweb.io
+  author: tanshiqi
+  mode: native
+  image: images/foyer.jpg
+
+- name: Manggo
+  description: >-
+    A translation and OCR tool for Windows, macOS and Linux: select text to
+    translate it, or capture part of the screen to read and translate its text.
+    Plugins add translation, OCR and speech services.
+  url: https://manggo.pylogmon.cn
+  author: Pylogmon
+  mode: native
+  image: images/manggo.png
+
+- name: Mimiloop
+  description: >-
+    A macOS audio player for musicians who learn songs by ear.
+    Select a passage on the waveform to loop it, slow it down without changing
+    the pitch, or isolate vocals, drums, and bass to hear each part clearly.
+  url: https://mottox2.com/mimiloop
+  author: mottox2
+  mode: web
+  image: images/mimiloop.webp
+
+- name: Repi
+  description: >-
+    A local-first listening trainer that reads English text aloud with on-device
+    voices and lets you repeat each sentence. Follow along with word-by-word
+    highlighting, look up words in an offline dictionary, and review saved
+    vocabulary with spaced repetition.
+  url: https://github.com/with5/repi
+  author: with5
+  mode: native
+  image: images/repi.jpg

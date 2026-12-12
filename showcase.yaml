@@ -1191,3 +1191,14 @@
   author: karolsko
   mode: native
   image: images/gg.jpg
+
+- name: "云播切片"
+  description: >-
+    A live-stream recorder for Windows and macOS that watches streamers on
+    Douyin, Bilibili and other platforms and records each broadcast when it
+    starts, locally or in the cloud. It also analyzes danmaku, finds
+    highlights and edits the recordings.
+  url: https://live.zyue.wiki/download
+  author: lizhongyue248
+  mode: native
+  image: images/yunbo.jpg

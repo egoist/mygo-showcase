@@ -533,9 +533,10 @@
 
 - name: Celestine
   description: >-
-    A fast, native notes app for Mac, Windows and Linux. Pages format as you
-    type, collections show as a list, table, board or calendar, a journal keeps
-    a page for every day, and sync is end-to-end encrypted.
+    A fast, native notes app for Mac, Windows and Linux, on a console-style
+    home screen of glass and waves. Pages format as you type, collections show
+    as tables, a journal keeps a page for every day, and sync is end-to-end
+    encrypted.
   url: https://celestine.halid.dev
   author: imhalid
   mode: native

@@ -1212,3 +1212,13 @@
   author: tanshiqi
   mode: native
   image: images/foyer.jpg
+
+- name: Manggo
+  description: >-
+    A translation and OCR tool for Windows, macOS and Linux: select text to
+    translate it, or capture part of the screen to read and translate its text.
+    Plugins add translation, OCR and speech services.
+  url: https://manggo.pylogmon.cn
+  author: Pylogmon
+  mode: native
+  image: images/manggo.png

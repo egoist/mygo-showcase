@@ -1244,3 +1244,13 @@
   author: with5
   mode: native
   image: images/repi.jpg
+
+- name: armari
+  description: >-
+    A local-first academic reference manager with full-text and semantic
+    search, PDF annotations, citations, Git/WebDAV sync, and an MCP server
+    for AI agents.
+  url: https://github.com/signalridge/armari
+  author: signalridge
+  mode: web
+  image: images/armari.jpg

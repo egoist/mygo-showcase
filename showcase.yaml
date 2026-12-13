@@ -1244,3 +1244,15 @@
   author: with5
   mode: native
   image: images/repi.jpg
+
+- name: notwoe
+  description: >-
+    A cross-platform ISO writer in pure Go. DD mode copies Linux and
+    hybrid ISOs byte-for-byte, Windows mode builds a GPT or MBR layout
+    with a FAT32 EFI System Partition and an exFAT data partition, and
+    bulk mode writes one image to several USB drives in a single
+    session, with SHA-256 read-back verification throughout.
+  url: https://github.com/rizdarmwn/notwoe
+  author: rizdarmwn
+  mode: native
+  image: images/notwoe.jpg

@@ -1244,3 +1244,13 @@
   author: with5
   mode: native
   image: images/repi.jpg
+
+- name: Textend
+  description: >-
+    A lightweight text editor for macOS, Windows, and Linux that runs without a
+    scripting runtime. Extensions let you add the features you want, and you
+    choose and install the runtimes and language servers they need.
+  url: https://github.com/xueelf/textend
+  author: xueelf
+  mode: native
+  image: images/textend.jpg

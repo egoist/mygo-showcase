@@ -1245,6 +1245,17 @@
   mode: native
   image: images/repi.jpg
 
+- name: Metrix.Bar
+  description: >-
+    Runs dashboards in the menu bar or system tray, the notch and system
+    widgets on macOS, Windows and Linux (experimental). Each dashboard is a
+    single .bar file with a JavaScript worker, from the official ones or written
+    by an AI coding agent.
+  url: https://metrix.bar
+  author: miantiao-me
+  mode: native
+  image: images/metrix-bar.jpg
+
 - name: armari
   description: >-
     A local-first academic reference manager with full-text and semantic

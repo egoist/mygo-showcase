@@ -1286,3 +1286,14 @@
   author: xueelf
   mode: native
   image: images/textend.jpg
+
+- name: TikTok Live Recorder Studio
+  description: >-
+    An open-source Windows app for recording TikTok livestreams to local MP4s.
+    It auto-records followed creators when they go live, previews several
+    streams at once, and trims and repairs recordings without touching the
+    originals.
+  url: https://github.com/fervids/Live-Recorder-Studio
+  author: fervids
+  mode: web
+  image: images/tiktok-live-recorder-studio.jpg

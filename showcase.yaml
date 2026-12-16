@@ -1286,3 +1286,14 @@
   author: xueelf
   mode: native
   image: images/textend.jpg
+
+- name: myFiles
+  description: >-
+    A native macOS file transfer tool over SSH/SFTP. A sidebar of SSH servers
+    sits beside local and remote file panes; drag files between them to upload
+    or download, with progress, speed and ETA, host key checks, ~/.ssh/config
+    import and a clickable breadcrumb path bar.
+  url: https://github.com/winniesi/myFiles
+  author: winniesi
+  mode: native
+  image: images/myfiles.jpg

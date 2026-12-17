@@ -1222,7 +1222,7 @@
   url: https://manggo.pylogmon.cn
   author: Pylogmon
   mode: native
-  image: images/manggo.png
+  image: images/manggo.jpg
 
 - name: Mimiloop
   description: >-
@@ -1286,6 +1286,39 @@
   author: xueelf
   mode: native
   image: images/textend.jpg
+
+- name: TikTok Live Recorder Studio
+  description: >-
+    An open-source Windows app for recording TikTok livestreams to local MP4s.
+    It auto-records followed creators when they go live, previews several
+    streams at once, and trims and repairs recordings without touching the
+    originals.
+  url: https://github.com/fervids/Live-Recorder-Studio
+  author: fervids
+  mode: web
+  image: images/tiktok-live-recorder-studio.jpg
+
+- name: MyClash
+  description: >-
+    A cross-platform proxy client built in pure Go with an embedded Mihomo
+    core and a native glass UI over a 3D solar-system backdrop. It manages
+    subscriptions and overrides, checks site availability, and supports
+    system proxy and TUN modes.
+  url: https://github.com/KevinTao/myclash
+  author: KevinTao
+  mode: native
+  image: images/myclash.jpg
+
+- name: myFiles
+  description: >-
+    A native macOS file transfer tool over SSH/SFTP. A sidebar of SSH servers
+    sits beside local and remote file panes; drag files between them to upload
+    or download, with progress, speed and ETA, host key checks, ~/.ssh/config
+    import and a clickable breadcrumb path bar.
+  url: https://github.com/winniesi/myFiles
+  author: winniesi
+  mode: native
+  image: images/myfiles.jpg
 
 - name: Chute
   description: >-

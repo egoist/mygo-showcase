@@ -1341,3 +1341,15 @@
   author: bestony
   mode: native
   image: images/teletidy.jpg
+
+- name: CoFellow
+  description: >-
+    A cross-platform AI coding partner written in pure Go with a native,
+    self-drawn UI. It runs a full agent loop with DAG tool scheduling, plan mode
+    and permission tiers, speaks OpenAI/Anthropic protocols with streaming
+    markdown, and adds a knowledge base, long-term memory, MCP plugins and a
+    phone client for remote control of your desktop or server.
+  url: https://github.com/xmengnet/CoFellow
+  author: xmengnet
+  mode: native
+  image: images/cofellow.png

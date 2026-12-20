@@ -1133,10 +1133,10 @@
 
 - name: "Myaoi · 喵译"
   description: >-
-    A native desktop AI translation, freeze-frame OCR and modular pipeline panel
-    for macOS, Windows and Linux, drawn with MyGo's native UI. Summon a Spotlight
-    panel with customizable Liquid Glass themes and Dynamic Island progress, chain
-    serial or parallel AI flows, and expose safe tools to local CLI and MCP agents.
+    A desktop panel for AI translation, freeze-frame OCR and modular AI
+    pipelines on macOS, Windows and Linux, drawn with MyGo's native UI. It opens
+    from anywhere with a shortcut, has customizable themes, runs serial or
+    parallel AI steps, and exposes safe tools to local CLI and MCP agents.
   url: https://myaoi.ayuilos.me
   author: Ayuilos
   mode: native

@@ -1343,7 +1343,10 @@
   image: images/teletidy.jpg
 
 - name: Ndor
-  description: Draw with code, for kids and coders~
+  description: >-
+    A desktop app for drawing with code, for kids and coders. It has modules for
+    canvas drawing, turtle graphics and flow diagrams, each with a tutorial of
+    levels, hints and reference solutions.
   url: https://github.com/zrcoder/ndor
   author: zrcoder
   mode: native

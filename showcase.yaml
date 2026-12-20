@@ -1022,7 +1022,6 @@
   mode: native
   image: images/binggantv.jpg
 
-
 - name: Larder
   description: >-
     An open-source, local-first library for the files, folders, web pages,
@@ -1133,11 +1132,11 @@
 
 - name: "Myaoi · 喵译"
   description: >-
-    A native desktop AI translation, OCR and modular pipeline panel for macOS,
-    Windows and Linux, drawn with MyGo's native UI. Summon a compact Spotlight
-    panel from anywhere, customize up to 9 functional tabs, chain serial or
-    parallel AI steps, and expose safe flows to local CLI and MCP agents.
-  url: https://github.com/ayuilos/myaoi
+    A desktop panel for AI translation, freeze-frame OCR and modular AI
+    pipelines on macOS, Windows and Linux, drawn with MyGo's native UI. It opens
+    from anywhere with a shortcut, has customizable themes, runs serial or
+    parallel AI steps, and exposes safe tools to local CLI and MCP agents.
+  url: https://myaoi.ayuilos.me
   author: Ayuilos
   mode: native
   image: images/myaoi.jpg
@@ -1341,6 +1340,26 @@
   author: bestony
   mode: native
   image: images/teletidy.jpg
+
+- name: Koi
+  description: >-
+    A keyboard-driven launcher for Windows. It combines app and NTFS file
+    search, web search, clipboard history, bookmarks and Windows system actions
+    in one native panel.
+  url: https://github.com/nefelibetas/Koi
+  author: nefelibetas
+  mode: native
+  image: images/koi.jpg
+
+- name: Ndor
+  description: >-
+    A desktop app for drawing with code, for kids and coders. It has modules for
+    canvas drawing, turtle graphics and flow diagrams, each with a tutorial of
+    levels, hints and reference solutions.
+  url: https://github.com/zrcoder/ndor
+  author: zrcoder
+  mode: native
+  image: images/ndor.png
 
 - name: CoFellow
   description: >-

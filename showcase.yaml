@@ -1022,7 +1022,6 @@
   mode: native
   image: images/binggantv.jpg
 
-
 - name: Larder
   description: >-
     An open-source, local-first library for the files, folders, web pages,
@@ -1341,6 +1340,16 @@
   author: bestony
   mode: native
   image: images/teletidy.jpg
+
+- name: Koi
+  description: >-
+    A keyboard-driven launcher for Windows. It combines app and NTFS file
+    search, web search, clipboard history, bookmarks and Windows system actions
+    in one native panel.
+  url: https://github.com/nefelibetas/Koi
+  author: nefelibetas
+  mode: native
+  image: images/koi.jpg
 
 - name: Ndor
   description: >-

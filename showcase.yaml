@@ -1344,10 +1344,10 @@
 
 - name: Koi
   description: >-
-    A fast, keyboard-driven launcher for Windows built with Go and MyGo. It
-    combines instant app and NTFS file search, web search, clipboard history,
-    bookmarks, and Windows system actions in one native panel.
+    A keyboard-driven launcher for Windows. It combines app and NTFS file
+    search, web search, clipboard history, bookmarks and Windows system actions
+    in one native panel.
   url: https://github.com/nefelibetas/Koi
   author: nefelibetas
   mode: native
-  image: images/koi.png
+  image: images/koi.jpg

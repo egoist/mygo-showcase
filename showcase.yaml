@@ -1407,7 +1407,7 @@
     An open-source Markdown publishing studio and feed reader for Windows. Write
     locally, publish personal sites to IPFS, IPNS, ENS or your own server, and
     read RSS, Atom, JSON Feed and IPFS sites offline.
-  url: https://github.com/eachroot/kinpage
+  url: https://kinpage.eachroot.org
   author: eachroot
   mode: native
   image: images/kinpage.jpg

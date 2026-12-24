@@ -1376,7 +1376,7 @@
     A terminal and coding-agent workbench for macOS and Windows, a port of Orca
     with a native MyGo UI. It runs coding agents in split panes, reviews Git
     diffs, and hands a live session to another computer or a phone.
-  url: https://github.com/dacsang97/gorca
+  url: https://gorca.sangn.dev/
   author: dacsang97
   mode: native
   image: images/gorca.png

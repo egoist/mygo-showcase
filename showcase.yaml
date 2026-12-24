@@ -1422,3 +1422,14 @@
   author: eachroot
   mode: native
   image: images/kinpage.jpg
+
+- name: YesPlayMusic
+  description: >-
+    An open-source native desktop music player for macOS, Windows, and Linux.
+    It plays local libraries out of the box with a record-shelf view, 3D
+    coverflow, lyrics and gapless playback, and adds online catalogs and
+    servers like Jellyfin, Plex and Subsonic through sandboxed plugins.
+  url: https://yesplaymusic.0xtangerine.com
+  author: qier222
+  mode: native
+  image: images/yesplaymusic.jpg

@@ -1402,6 +1402,17 @@
   mode: native
   image: images/ave-mujica.png
 
+- name: "Go TwinDesk"
+  description: >-
+    A lightweight LAN keyboard and mouse sharing tool built with Go and MyGo.
+    Pair devices over a TLS 1.3 connection, arrange their screens on a board,
+    and steer the cursor across adjacent screen edges; it covers Windows,
+    Linux and Android with a small native UI and no Electron or WebView.
+  url: https://go-twindesk.pages.dev/
+  author: fanqie03
+  mode: native
+  image: images/go-twindesk.jpg
+
 - name: KinPage
   description: >-
     An open-source Markdown publishing studio and feed reader for Windows. Write

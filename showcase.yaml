@@ -1433,3 +1433,11 @@
   author: qier222
   mode: native
   image: images/yesplaymusic.jpg
+
+- name: Clash Moon
+  description: >-
+    A modern desktop GUI for Mihomo, powered by MyGo.
+  url: https://github.com/StinkyPeach/clash-moon
+  author: StinkyPeach
+  mode: native
+  image: images/clash-moon.jpg

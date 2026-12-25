@@ -1433,3 +1433,14 @@
   author: qier222
   mode: native
   image: images/yesplaymusic.jpg
+
+- name: MTE
+  description: >-
+    A lightweight, open-source code editor for macOS, Windows, and Linux.
+    Edit the same file in split panes with a shared undo history, search
+    unsaved changes across the workspace, and preview replacements before
+    applying them.
+  url: https://github.com/Open-Mte/mte
+  author: MaLuns
+  mode: native
+  image: images/mte.jpg

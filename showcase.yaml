@@ -1444,3 +1444,13 @@
   author: MaLuns
   mode: native
   image: images/mte.jpg
+
+- name: Clash Moon
+  description: >-
+    A desktop proxy client for Mihomo on Windows, Linux, and macOS. Supports
+    system proxy and TUN routing, subscription profiles, parallel latency tests,
+    live traffic and connection monitoring, and a system tray.
+  url: https://github.com/StinkyPeach/clash-moon
+  author: StinkyPeach
+  mode: native
+  image: images/clash-moon.jpg

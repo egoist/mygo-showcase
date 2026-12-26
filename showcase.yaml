@@ -1464,3 +1464,15 @@
   author: angelospanag
   mode: native
   image: images/goggles.jpg
+
+- name: myterm
+  description: >-
+    A pure-Go, zero-CGO multi-protocol terminal and remote operations workbench
+    for macOS, Windows, and Linux. Supports SSH, SFTP, multi-vendor S3 object
+    storage, RDP/VNC/MyDesk remote desktop, KVM/Libvirt virtualization,
+    WireGuard mesh and multi-hop tunnels, host monitoring, and an encrypted
+    KeePass-compatible keyring.
+  url: https://github.com/scriptk1d/myterm
+  author: scriptk1d
+  mode: native
+  image: images/myterm.png

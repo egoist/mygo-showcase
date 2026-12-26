@@ -1454,3 +1454,13 @@
   author: StinkyPeach
   mode: native
   image: images/clash-moon.jpg
+
+- name: Goggles
+  description: >-
+    A client for GOG.com on macOS, Windows and Linux. Browse your library,
+    download and update games, and play them with cloud saves and achievements,
+    running Windows games through CrossOver or Wine.
+  url: https://github.com/angelospanag/goggles
+  author: angelospanag
+  mode: native
+  image: images/goggles.jpg

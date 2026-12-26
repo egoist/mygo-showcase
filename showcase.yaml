@@ -1464,3 +1464,13 @@
   author: angelospanag
   mode: native
   image: images/goggles.jpg
+
+- name: Takt
+  description: >-
+    A native desktop YouTube Music client for Windows, macOS, and Linux.
+    Supports lossless FLAC playback, word-synced lyrics, a dynamic and manual
+    audio equalizer, Spotify playlist import, and Discord Rich Presence.
+  url: https://github.com/miukyo/takt
+  author: miukyo
+  mode: native
+  image: images/takt.jpg

@@ -1496,3 +1496,15 @@
   author: shinnjyuu
   mode: native
   image: images/satsuyaku.jpg
+
+- name: Magpie Pulse
+  description: >-
+    A lightweight native desktop quota monitor for Magpie (macOS first, with
+    experimental Windows and Linux builds), inspired by Pulse's floating rail.
+    Docks to any screen edge or floats with Liquid Glass, Dark, and Light
+    surfaces, showing short- and long-cycle usage rings, reset countdowns,
+    time-segmented pace hints, multi-provider pools, and signed auto-updates.
+  url: https://github.com/jae-jae/magpie-pulse
+  author: jae-jae
+  mode: native
+  image: images/magpie-pulse.jpg

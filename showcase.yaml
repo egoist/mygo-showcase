@@ -1507,3 +1507,13 @@
   author: vinaycharlie01
   mode: native
   image: images/xdraw.jpg
+
+- name: DCExport
+  description: >-
+    Export Discord channel and DM history to DiscordChatExporter-compatible JSON
+    for Dixi, with incremental sync, remembered channel selections, and a
+    portable desktop app plus CLI.
+  url: https://github.com/sao-coding/dcexport
+  author: sao-coding
+  mode: native
+  image: images/dcexport.png

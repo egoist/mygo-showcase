@@ -1553,3 +1553,14 @@
   author: jae-jae
   mode: native
   image: images/magpie-pulse.jpg
+
+- name: Fennec
+  description: >-
+    A cross-platform desktop app for managing packages across
+    Windows, WSL, macOS and Linux. Browse installed packages,
+    check for updates, find duplicate installations and manage
+    multiple package managers in one place.
+  url: https://github.com/southsala/fennec
+  author: southsala
+  mode: web
+  image: images/fennec.png

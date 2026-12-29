@@ -1529,3 +1529,15 @@
   author: zkevindev
   mode: web
   image: images/diskkite.jpg
+
+- name: TailChat
+  description: >-
+    An account-free, end-to-end encrypted P2P text and file transfer app across
+    iOS, iPadOS, Android, Android TV, macOS, Windows, and Linux. Pair devices by
+    QR code for full-speed LAN direct transfers and automatic cross-network
+    relay, with original-quality photos, multi-GB resumable transfers, channels,
+    optional always-on NAS nodes, and desktop AI tool integration.
+  url: https://github.com/jae-jae/tailchat
+  author: jae-jae
+  mode: native
+  image: images/tailchat.jpg

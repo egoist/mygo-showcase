@@ -1553,3 +1553,16 @@
   author: jae-jae
   mode: native
   image: images/magpie-pulse.jpg
+
+- name: ai-dog-agent
+  description: >-
+    A desktop multi-agent AI coding assistant with a native UI built entirely in
+    Go. An orchestrator dispatches project-level sub-agents with isolated
+    contexts, models, tools and budgets, while write operations and shell
+    commands require approval and can be rolled back. Includes MCP servers,
+    tree-sitter code indexing for 14 languages, an auto-fix loop for build and
+    test failures, and SQLite-backed task, usage and trace observability.
+  url: https://github.com/xhg007/ai-dog-agent
+  author: xhg007
+  mode: native
+  image: images/ai-dog-agent.jpg

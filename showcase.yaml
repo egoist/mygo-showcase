@@ -1553,3 +1553,14 @@
   author: jae-jae
   mode: native
   image: images/magpie-pulse.jpg
+
+- name: Dive Makeup
+  description: >-
+    An open-source native desktop AI companion and computer-use agent for macOS,
+    Windows, and Linux. Lives in a compact floating island to guide you on screen
+    with real-time voice and annotations, or safely operate everyday apps and
+    browsers on your behalf with instant physical-takeover yield.
+  url: https://dive.makeup
+  author: web-casa
+  mode: native
+  image: images/dive-makeup.webp

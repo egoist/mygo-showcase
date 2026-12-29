@@ -1553,3 +1553,14 @@
   author: jae-jae
   mode: native
   image: images/magpie-pulse.jpg
+
+- name: jjgo
+  description: >-
+    A cross-platform native desktop client for Jujutsu (jj) built with Go, MyGo,
+    and Onevra. It brings the commit DAG, workspaces, diff and partial commits,
+    code review stored in git refs, GitHub PRs, and operation log time travel
+    into one undoable workbench.
+  url: https://zmj159809.github.io/jjgo/
+  author: zmj159809
+  mode: native
+  image: images/jjgo.png

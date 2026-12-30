@@ -1520,14 +1520,12 @@
 
 - name: DiskKite
   description: >-
-    A local-first disk space analyzer and safe cleanup tool for macOS, Windows
-    and Linux. It audits local AI models and coding agents, Docker and OrbStack
-    containers, developer caches, Git worktrees, duplicate files with CoW
-    deduplication, local listening ports, and hidden system space—with zero
-    automatic deletion.
+    DiskKite shows where disk space goes on macOS, Windows and Linux.
+    Review local AI models, developer caches, Git worktrees and duplicate
+    files before choosing what to clean up.
   url: https://github.com/zkevindev/DiskKite
   author: zkevindev
-  mode: web
+  mode: native
   image: images/diskkite.jpg
 
 - name: TailChat
@@ -1553,6 +1551,17 @@
   author: jae-jae
   mode: native
   image: images/magpie-pulse.jpg
+
+- name: EplayerX
+  description: >-
+    A video player and media library client for Windows, built with MyGo's
+    native GPU UI. Connects to Emby, Jellyfin, Plex, cloud drives, WebDAV, SMB
+    and FTP with a scraped poster wall, hardware-decoded 4K HDR and Blu-ray
+    playback, styled subtitles, GPU danmaku and MCP support.
+  url: https://github.com/liixing/eplayerx/releases
+  author: liixing
+  mode: native
+  image: images/eplayerx.jpg
 
 - name: Fennec
   description: >-

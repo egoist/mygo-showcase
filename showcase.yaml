@@ -1606,3 +1606,13 @@
   author: xhg007
   mode: native
   image: images/ai-dog-agent.jpg
+
+- name: TinyASR Desktop
+  description: >-
+    Offline push-to-talk dictation for the macOS menu bar, based on TinyASR,
+    Telegram's AI speech recognition model. Hold a key, speak and release to
+    type in Russian, English or Ukrainian, with an included CLI for AI agents.
+  url: https://github.com/rmay1er/tinyasr-desktop
+  author: rmay1er
+  mode: native
+  image: images/tinyasr-desktop.jpg

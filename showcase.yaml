@@ -1553,3 +1553,14 @@
   author: jae-jae
   mode: native
   image: images/magpie-pulse.jpg
+
+- name: EplayerX
+  description: >-
+    A video player and media library client for Windows, built with MyGo's
+    native GPU UI. Connects to Emby, Jellyfin, Plex, cloud drives, WebDAV, SMB
+    and FTP with a scraped poster wall, hardware-decoded 4K HDR and Blu-ray
+    playback, styled subtitles, GPU danmaku and MCP support.
+  url: https://github.com/liixing/eplayerx/releases
+  author: liixing
+  mode: native
+  image: images/eplayerx.jpg

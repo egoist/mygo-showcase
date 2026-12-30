@@ -1616,3 +1616,13 @@
   author: rmay1er
   mode: native
   image: images/tinyasr-desktop.jpg
+
+- name: nanopaper
+  description: >-
+    A free infinite-canvas drawing app for iPad, designed for manga idea sketches
+    and storyboards. Draw freely with Apple Pencil or your finger, then place A4
+    pages anywhere on the canvas and export them as PNG images.
+  url: https://apps.apple.com/app/id6844632557
+  author: hashrock
+  mode: native
+  image: images/nanopaper.jpg

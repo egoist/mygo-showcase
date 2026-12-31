@@ -1627,3 +1627,14 @@
   author: isfk
   mode: native
   image: images/airplayer.jpg
+
+- name: Torre
+  description: >-
+    A native torrent cinema for Linux, macOS and Windows. Follow uploaders and
+    feeds, search The Pirate Bay from Discover, keep an instant FTS5 SQLite
+    library, and stream releases into a built-in player without filling the
+    disk — local-first with no account or telemetry.
+  url: https://github.com/sndgth/torre
+  author: sndgth
+  mode: native
+  image: images/torre.jpg

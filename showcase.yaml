@@ -1648,3 +1648,13 @@
   author: hashrock
   mode: native
   image: images/nanopaper.jpg
+
+- name: Miora
+  description: >-
+    Miora is a local Markdown editor built with MyGo native UI, combining
+    lightness and elegance. Clean interface, low-distraction interaction,
+    crafted for immersive writing.
+  url: https://github.com/ywxzm03/Miora
+  author: ywxzm03
+  mode: native
+  image: images/miora.png

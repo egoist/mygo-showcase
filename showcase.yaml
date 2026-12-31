@@ -1617,6 +1617,17 @@
   mode: native
   image: images/tinyasr-desktop.jpg
 
+- name: AirPlayer
+  description: >-
+    A compact local music player built with Go and MyGo native UI for macOS
+    and Windows. A floating frosted-glass bar with playlist, synced lyrics,
+    a mini player, corner snapping, media keys and adjustable transparency
+    and blur.
+  url: https://github.com/isfk/AirPlayer-MyGo
+  author: isfk
+  mode: native
+  image: images/airplayer.jpg
+
 - name: Torre
   description: >-
     A native torrent cinema for Linux, macOS and Windows. Follow uploaders and

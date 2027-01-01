@@ -1670,3 +1670,12 @@
   author: ywxzm03
   mode: native
   image: images/miora.png
+
+- name: CatDB
+  description: >-
+    An open-source desktop client for MySQL, MariaDB, PostgreSQL, SQLite and
+    Dameng. Run SQL queries, edit table data, compare schemas and sync data
+    across databases on macOS, Windows and Linux.
+  url: https://github.com/peisp/catdb
+  author: peisp
+  mode: native

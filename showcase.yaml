@@ -1649,11 +1649,23 @@
   mode: native
   image: images/nanopaper.jpg
 
+- name: Luvia
+  description: >-
+    A native desktop video player for macOS, Windows and Linux, built with Go
+    and MyGo's native UI (no webview). Features discovery, a poster-wall
+    library, tracking, search, danmaku, declarative JSON source rules, and a
+    separate aspect-matched player window backed by a local streaming cache
+    proxy.
+  url: https://github.com/orbcast/luvia
+  author: Leo-Ann
+  mode: native
+  image: images/luvia.webp
+
 - name: Miora
   description: >-
-    Miora is a local Markdown editor built with MyGo native UI, combining
-    lightness and elegance. Clean interface, low-distraction interaction,
-    crafted for immersive writing.
+    A local Markdown editor for macOS, Windows and Linux with live WYSIWYG
+    rendering, LaTeX math, Mermaid diagrams, immersive and typewriter modes,
+    multi-tab workspaces, and HTML/PDF export.
   url: https://github.com/ywxzm03/Miora
   author: ywxzm03
   mode: native

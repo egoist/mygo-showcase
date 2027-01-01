@@ -1660,3 +1660,13 @@
   author: Leo-Ann
   mode: native
   image: images/luvia.webp
+
+- name: Miora
+  description: >-
+    A local Markdown editor for macOS, Windows and Linux with live WYSIWYG
+    rendering, LaTeX math, Mermaid diagrams, immersive and typewriter modes,
+    multi-tab workspaces, and HTML/PDF export.
+  url: https://github.com/ywxzm03/Miora
+  author: ywxzm03
+  mode: native
+  image: images/miora.png

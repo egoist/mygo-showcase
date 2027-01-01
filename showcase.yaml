@@ -1670,3 +1670,13 @@
   author: ywxzm03
   mode: native
   image: images/miora.png
+
+- name: Dixi
+  description: >-
+    Build an AI that talks like you from your own chat history. Local
+    analysis of Instagram, Messenger, Discord and LINE exports, turned
+    into a SKILL.md voice file. Analysis stays on your computer.
+  url: https://github.com/sao-coding/dixi
+  author: sao-coding
+  mode: native
+  image: images/dixi.png

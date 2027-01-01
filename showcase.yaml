@@ -1670,3 +1670,16 @@
   author: ywxzm03
   mode: native
   image: images/miora.png
+
+- name: Siphon
+  description: >-
+    A cross-platform desktop download manager for macOS, Windows, and Linux
+    built with MyGo's native UI. Supports HTTP/HTTPS segmented downloads with
+    dynamic work-stealing, HLS/DASH streams, BitTorrent/Magnet, offline site
+    mirroring, FTP/FTPS, SFTP, TFTP, SCP, WebDAV, Metalink, S3, and IPFS,
+    with a live segment inspector, encrypted credential vault, and browser
+    extensions.
+  url: https://github.com/scriptk1d/siphon
+  author: scriptk1d
+  mode: native
+  image: images/siphon.png

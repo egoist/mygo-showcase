@@ -1673,9 +1673,9 @@
 
 - name: Dixi
   description: >-
-    Build an AI that talks like you from your own chat history. Local
-    analysis of Instagram, Messenger, Discord and LINE exports, turned
-    into a SKILL.md voice file. Analysis stays on your computer.
+    Analyzes Instagram, Messenger, Discord and LINE chat exports locally to
+    build a SKILL.md voice file for an AI that talks like you. All analysis
+    stays on your computer.
   url: https://github.com/sao-coding/dixi
   author: sao-coding
   mode: native

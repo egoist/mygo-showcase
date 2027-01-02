@@ -1671,6 +1671,26 @@
   mode: native
   image: images/miora.png
 
+- name: Dixi
+  description: >-
+    Analyzes Instagram, Messenger, Discord and LINE chat exports locally to
+    build a SKILL.md voice file for an AI that talks like you. All analysis
+    stays on your computer.
+  url: https://github.com/sao-coding/dixi
+  author: sao-coding
+  mode: native
+  image: images/dixi.png
+
+- name: CatDB
+  description: >-
+    An open-source desktop client for MySQL, MariaDB, PostgreSQL, SQLite and
+    Dameng. Run SQL queries, edit table data, compare schemas and sync data
+    across databases on macOS, Windows and Linux.
+  url: https://github.com/peisp/catdb
+  author: peisp
+  mode: native
+  image: images/catdb.jpg
+
 - name: PackVector
   description: >-
     A pure-Go, zero-CGO archive manager for macOS, Windows, and Linux with a

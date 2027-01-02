@@ -1722,7 +1722,7 @@
     your Mac build and run your project on your own Windows PC. The agent can
     then check a screenshot of the window, press buttons, fill in fields and
     bring files back to the Mac.
-  url: https://github.com/skt-t1-byungi/winrei
+  url: https://winrei.byungi.dev
   author: skt-t1-byungi
   mode: native
   image: images/winrei.jpg

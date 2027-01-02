@@ -1715,3 +1715,14 @@
   author: scriptk1d
   mode: native
   image: images/siphon.png
+
+- name: WinRei
+  description: >-
+    An open-source app for Mac and Windows that lets Claude Code or Codex on
+    your Mac build and run your project on your own Windows PC. The agent can
+    then check a screenshot of the window, press buttons, fill in fields and
+    bring files back to the Mac.
+  url: https://winrei.byungi.dev
+  author: skt-t1-byungi
+  mode: native
+  image: images/winrei.jpg

@@ -1715,3 +1715,13 @@
   author: scriptk1d
   mode: native
   image: images/siphon.png
+
+- name: SJTU-MCP
+  description: >-
+    An unofficial desktop app and local MCP server for Shanghai Jiao Tong
+    University students.
+    Connect the SJTU capabilities to your own agent in one click.
+  url: https://sjtumcp.changyo.me
+  author: Dela-Agent-Project
+  mode: web
+  image: images/sjtu-mcp.webp

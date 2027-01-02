@@ -1690,3 +1690,15 @@
   author: peisp
   mode: native
   image: images/catdb.jpg
+
+- name: PackVector
+  description: >-
+    A pure-Go, zero-CGO archive manager for macOS, Windows, and Linux with a
+    native desktop UI and CLI. Opens, creates, searches, converts, and repairs
+    50+ archive and filesystem formats—including ZIP, 7z, TAR, RAR, ISO,
+    SquashFS, and ext4—with hardware-accelerated codecs, kernel-confined
+    extraction, security auditing, and Reed-Solomon recovery records.
+  url: https://github.com/scriptk1d/packvector
+  author: scriptk1d
+  mode: native
+  image: images/packvector.png

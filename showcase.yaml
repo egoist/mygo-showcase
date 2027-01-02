@@ -1718,9 +1718,10 @@
 
 - name: WinRei
   description: >-
-    Lets Claude Code or Codex on your Mac build and run your app on your own
-    Windows PC, then check a screenshot of its window, press its buttons and
-    fill in its fields. The Mac app and the Windows app are both native MyGo UI.
+    An open-source app for Mac and Windows that lets Claude Code or Codex on
+    your Mac build and run your project on your own Windows PC. The agent can
+    then check a screenshot of the window, press buttons, fill in fields and
+    bring files back to the Mac.
   url: https://github.com/skt-t1-byungi/winrei
   author: skt-t1-byungi
   mode: native

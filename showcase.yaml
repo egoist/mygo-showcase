@@ -1715,3 +1715,13 @@
   author: scriptk1d
   mode: native
   image: images/siphon.png
+
+- name: WinRei
+  description: >-
+    Lets Claude Code or Codex on your Mac build and run your app on your own
+    Windows PC, then check a screenshot of its window, press its buttons and
+    fill in its fields. The Mac app and the Windows app are both native MyGo UI.
+  url: https://github.com/skt-t1-byungi/winrei
+  author: skt-t1-byungi
+  mode: native
+  image: images/winrei.jpg
